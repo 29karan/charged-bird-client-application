@@ -50,7 +50,7 @@ class _SplashScreenState extends State<SplashScreen>
   }
 
   void _goToNext() {
-    Navigator.pushReplacementNamed(context, '/home');
+    Navigator.pushReplacementNamed(context, '/login');
   }
 
   @override
