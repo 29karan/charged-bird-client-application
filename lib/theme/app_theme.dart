@@ -11,7 +11,7 @@ class AppTheme {
       primary: AppColors.primary,
       secondary: AppColors.secondary,
       background: AppColors.background,
-      surface: AppColors.surface,
+      surface: AppColors.surface1,
       error: AppColors.error,
     ),
     scaffoldBackgroundColor: AppColors.background,
@@ -19,7 +19,7 @@ class AppTheme {
     textTheme: AppTextTheme.lightTextTheme,
 
     appBarTheme: AppBarTheme(
-      backgroundColor: AppColors.surface,
+      backgroundColor: AppColors.surface1,
       elevation: 0,
       titleTextStyle: AppTextTheme.lightTextTheme.titleLarge,
       iconTheme: IconThemeData(color: AppColors.textPrimary),
@@ -34,7 +34,7 @@ class AppTheme {
     ),
 
     cardTheme: CardThemeData(
-      color: AppColors.surface,
+      color: AppColors.surface1,
       elevation: 4,
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
     ),

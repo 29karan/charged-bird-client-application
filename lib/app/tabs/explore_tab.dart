@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:chargedbird/screens/explore_sections.dart';
 
 class ExploreTab extends StatelessWidget {
   const ExploreTab({super.key});
@@ -7,12 +8,7 @@ class ExploreTab extends StatelessWidget {
   Widget build(BuildContext context) {
     return Navigator(
       onGenerateRoute: (settings) {
-        return MaterialPageRoute(
-          builder: (_) => Scaffold(
-            appBar: AppBar(title: const Text('Explore')),
-            body: const Center(child: Text('Explore Tab Content')),
-          ),
-        );
+        return MaterialPageRoute(builder: (_) => const ExploreSectionWidget());
       },
     );
   }
